@@ -1,0 +1,6 @@
+{
+  "terminal.integrated.profiles.linux": {
+    "Host Bash": { "path": "/usr/bin/bash", "args": ["-l"] }
+  },
+  "terminal.integrated.defaultProfile.linux": "Host Bash"
+}
